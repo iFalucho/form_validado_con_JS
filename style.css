@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(244, 244, 238);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#registroForm {
+    background-color: rgb(233, 231, 229);
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 10px 10px 10px rgb(206, 206, 206);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+label.inline {
+    display: inline-block;
+}
+
+input, select {
+    padding: 5px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+}
+
+input[type="checkbox"]{
+    margin-top: 10px;
+    margin-bottom: 10px;    
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select{
+    width: 100%;
+}
+
+input[type='submit']{
+    color: white;
+    background-color: rgb(255, 111, 0);
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+input[type='submit']:hover{
+    color: white;
+    background-color: rgb(202, 88, 0);
+    padding: 16px;
+}
+
+.error {
+    color: red;
+    font-size: 10px;
+}
